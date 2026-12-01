@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Galería</title>
+	<link rel="stylesheet" type="text/css" href="dist/skippr.css">
+
+	<style>
+		#container{
+			width: 800px;
+			height: 400px;
+			position: relative;
+		}
+
+	</style>
+
+</head>
+<body>
+
+<div id="container">
+    <div id="theTarget">
+        <div style="background-image: url(assets/img/test1.jpg)"></div>
+        <div style="background-image: url(assets/img/test2.jpg)"></div>
+        <div style="background-image: url(assets/img/test3.jpg)"></div>
+        <div style="background-image: url(assets/img/test4.jpg)"></div>
+        <div style="background-image: url(assets/img/test5.jpg)"></div>
+    </div>    
+</div>
+
+
+
+<script src="https://code.jquery.com/jquery-2.2.4.js" integrity="sha256-iT6Q9iMJYuQiMWNd9lDyBUStIq/8PuOW33aOqmvFpqI=" crossorigin="anonymous"></script>
+
+<script type="text/javascript" src="dist/skippr.js"></script>
+
+<script type="text/javascript">
+	$(document).ready(function(){
+
+    $("#theTarget").skippr();
+
+});
+
+</script>
+</body>
+</html>
